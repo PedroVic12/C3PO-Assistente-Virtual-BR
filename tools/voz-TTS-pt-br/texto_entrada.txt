@@ -1,1 +1,1 @@
-Olá, Boa noite, mestre Pedro Victor! Qual programa devemos programar hoje?
+Olá, Boa noite, mestre Pedro Victor! Iniciando o detector de movimentos com OpenCV.
