@@ -1,1 +1,1 @@
-Pronto. A aba de calistenia agora lembra a última planilha Excel carregada, mostra o nome e a data, e gerei a planilha gohan catalogo com os dez exercícios e nove vídeos, com todos os links preservados. Os três arquivos antigos continuam intactos como reserva.
+Pronto. No portfólio, completei os ícones de tecnologia no site config, criei a seção Stack e uma galeria, e deixei os nomes sugeridos das imagens novas na pasta public assets. Imagens que ainda não existem somem sozinhas sem quebrar a página.
