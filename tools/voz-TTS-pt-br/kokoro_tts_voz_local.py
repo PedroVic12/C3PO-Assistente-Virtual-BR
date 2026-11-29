@@ -32,6 +32,7 @@ VOICES = [
 
 VOICE = VOICES[3]
 
+
 LANGUAGE = "p"
 multiplicador = 1 # teste entre (0,1)
 sample_rate = multiplicador * 24 * 1000  # 24kHz
