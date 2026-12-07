@@ -1,1 +1,1 @@
-Olá, Boa tarde, mestre Pedro Victor! Abrindo o dashboard de tempo Git.
+Iniciando Dashboard Tempo Git
