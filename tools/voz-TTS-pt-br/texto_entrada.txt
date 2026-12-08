@@ -1,1 +1,1 @@
-Iniciando Dashboard Tempo Git
+Olá, Boa tarde, mestre Pedro Victor! Iniciando a interface gráfica Launcher GUI.
